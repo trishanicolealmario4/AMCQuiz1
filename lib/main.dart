@@ -46,12 +46,12 @@ class _MyHomePageState extends State<MyHomePage> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold( // #2 Pangunahing layout ng page may app bar at body
+    return Scaffold( // #2 Main layout ng screen may AppBar at body
       appBar: AppBar( // #3 App bar sa itaas ng screen, nagpapakita ng title
         title: Text(widget.title), // #4 ipinapakita ang title ng app sa AppBar
       ),
       body: Center( // #7 I-center ang child widget sa gitna ng screen
-        child: Column( // #6 Nag-aayos ng mga anak nito nang patayo (vertical)
+        child: Column( // #6 Ina-arrange ang widgets top to bottom
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
             const Text(
@@ -62,7 +62,7 @@ class _MyHomePageState extends State<MyHomePage> {
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             Container( // #8 pwede lang gamitin para ilagay ang Row
-              child: Row( // #5 nag-aayos ng mga anak nang horizontal
+              child: Row( // #5 Ina-arrange ang widgets left to right
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: const [],
               ),
